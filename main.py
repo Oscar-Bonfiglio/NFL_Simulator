@@ -1,13 +1,22 @@
 import json
 import os
 import copy
+import sys
+import types
 from typing import Dict, Optional
 from flask import Flask, jsonify, request, send_from_directory
 try:
     from flask_cors import CORS
 except ImportError:
     CORS = None
- 
+
+# Let "NFL_Simulator" resolve to this folder, whatever the folder is named
+_BASE = os.path.dirname(os.path.abspath(__file__))
+if "NFL_Simulator" not in sys.modules:
+    _pkg = types.ModuleType("NFL_Simulator")
+    _pkg.__path__ = [_BASE]
+    sys.modules["NFL_Simulator"] = _pkg
+
 from NFL_Simulator.data.entities.team import Team
 from NFL_Simulator.data.entities.game import Game, WeatherCondition
 from NFL_Simulator.simulation.game_engine import GameEngine
