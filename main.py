@@ -420,11 +420,10 @@ def health():
  
  
 # Entry Point
+# Entry Point
 if __name__ == "__main__":
-    print("NFL Season Simulator API starting on http://localhost:5000")
-    print("Available endpoints:")
-    for rule in app.url_map.iter_rules():
-        print(f"  {', '.join(rule.methods - {'HEAD','OPTIONS'}):8s} {rule.rule}")
-    app.run(debug=True, port=5000)
+    port = int(os.environ.get("PORT", 5001))
+    print(f"NFL Season Simulator API starting on http://localhost:{port}")
+    app.run(host="0.0.0.0", port=port, debug=os.environ.get("DEBUG") == "1")
  
 
