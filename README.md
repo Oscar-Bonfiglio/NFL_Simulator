@@ -34,3 +34,15 @@ The interactive interface lives in `static/` and is served by Flask. There is no
 Open `http://localhost:5000` after running the backend.
 
 See `ABOUT.md` to personalize the creator information shown in the interface.
+
+
+<img width="1469" height="868" alt="Screenshot 2026-11-27 at 1 42 05 PM" src="https://github.com/user-attachments/assets/14a34f81-4363-40e4-93ae-d8339e222e94" />
+
+
+
+<img width="1453" height="551" alt="Screenshot 2026-11-27 at 1 39 05 PM" src="https://github.com/user-attachments/assets/2262d0fd-f381-4e55-804b-ab4252e8a2b7" />
+
+
+<img width="1469" height="864" alt="Screenshot 2026-11-27 at 1 38 36 PM" src="https://github.com/user-attachments/assets/88faf2a3-0d25-4725-8faa-954b3b4da045" />
+
+
